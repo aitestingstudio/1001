@@ -1,0 +1,23 @@
+THE 12 WORDS — copy-paste prompt additions
+1. Procedural noise — add procedural noise texture, detailed terrain surface
+2. Normal maps — normal-mapped surface detail, paw prints pressed into ground
+3. Roughness — roughness map, wet ice glossy reflective, fur matte
+4. Ambient occlusion — soft ambient occlusion, contact shadows, shaded crevices
+5. HDRI sky — HDRI evening sky lighting, realistic environment reflections
+6. Soft shadows — long soft shadows across the scene
+7. Planar reflection — mirror-like planar reflection on still water
+8. Subsurface scattering — translucent ears and snow glowing in backlight
+9. Particles — dust particles bursting off every paw, floating motes
+10. Volumetric light — god rays through mist
+11. Motion blur — cinematic motion blur on fast movement
+12. Colour grade — rich cinematic film colour grade
+
+CAPTION
+"Make it look real" won't help. Say these 12 words. 👇
+Same animals. Twelve words later.
+Comment TEST and I'll send the 12 prompts.
+Which word made the biggest difference?
+#AIVideo #AIPrompts #AITestingStudio
+
+PINNED COMMENT
+Be honest 👇 Which of the 12 words changed everything — 1, 7, 9 or 12?

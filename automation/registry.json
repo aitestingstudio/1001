@@ -1,0 +1,9 @@
+{
+  "account": "aitestingstudio",
+  "follow_gate": true,
+  "not_following_message": "Almost there 👇 Follow @aitestingstudio first, then reply {keyword} again and I'll send your link.",
+  "rules": [
+    {"keyword": "TEST", "reel": "Twelve Words", "github_path": "reels/twelve-words", "message": "Here are the 12 prompts 👇 {link}"},
+    {"keyword": "ANIME", "reel": "Indian Anime Summer", "github_path": "reels/indian-anime-summer", "message": "Here are the scene prompts 👇 {link}"}
+  ]
+}
