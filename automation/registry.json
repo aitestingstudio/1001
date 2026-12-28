@@ -22,10 +22,11 @@
     {
       "keyword": "HIGHWAY",
       "reel": "Mountain Highway Tea",
-      "reel_url": null,
+      "reel_url": "https://www.instagram.com/reel/DhftQsFBmr3/",
       "github_path": "reels/mountain-highway-tea",
       "link": "https://github.com/aitestingstudio/1001/tree/main/reels/mountain-highway-tea",
-      "message": "Here is the full tea-shop scene guide 👇 {link}"
+      "message": "Here is the full tea-shop scene guide 👇 {link}",
+      "media_id": "18132692956887436"
     }
   ]
 }

@@ -11,7 +11,7 @@ Solo tests + honest comparisons of AI video models. New test daily.
 | Reel | Keyword | What you learn | Guide |
 |---|---|---|---|
 | [Twelve Words](https://www.instagram.com/reel/DhccbJuTweR/) | `TEST` | 12 graphics words that make AI video look real; burning 3D-text hook; geek narration sync | [reels/twelve-words](reels/twelve-words/) |
-| Mountain Highway Tea | `HIGHWAY` | 3-scene slow story: empty hands → buy chai → share the view; style + character lock | [reels/mountain-highway-tea](reels/mountain-highway-tea/) |
+| [Mountain Highway Tea](https://www.instagram.com/reel/DhftQsFBmr3/) | `HIGHWAY` | 3-scene slow story: empty hands → buy chai → share the view; style + character lock | [reels/mountain-highway-tea](reels/mountain-highway-tea/) |
 | [Indian Anime Summer](https://www.instagram.com/reel/Dhc_-UDJPor/) | `ANIME` | Dreamy painterly anime style recipe; same character + cat across 7 scenes; Indian locations | [reels/indian-anime-summer](reels/indian-anime-summer/) |
 
 ## How to use these guides

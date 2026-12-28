@@ -1,6 +1,6 @@
 # Mountain Highway Tea — A Chai Stop Where the Road Touches the Clouds
 
-**Watch the reel:** https://www.instagram.com/aitestingstudio/
+**Watch the reel:** https://www.instagram.com/reel/DhftQsFBmr3/
 **Get this guide:** comment `HIGHWAY` on the reel (follow @aitestingstudio first)
 
 A slow, mesmerising 15-second anime story: a couple stops their car beside a
