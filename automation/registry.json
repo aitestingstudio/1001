@@ -18,6 +18,14 @@
       "github_path": "reels/indian-anime-summer",
       "link": "https://github.com/aitestingstudio/1001/tree/main/reels/indian-anime-summer",
       "message": "Here are the scene prompts 👇 {link}"
+    },
+    {
+      "keyword": "HIGHWAY",
+      "reel": "Mountain Highway Tea",
+      "reel_url": null,
+      "github_path": "reels/mountain-highway-tea",
+      "link": "https://github.com/aitestingstudio/1001/tree/main/reels/mountain-highway-tea",
+      "message": "Here is the full tea-shop scene guide 👇 {link}"
     }
   ]
 }
