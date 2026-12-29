@@ -38,9 +38,11 @@
     {
       "keyword": "SKYCAT",
       "reel": "Sky Cat",
+      "reel_url": "https://www.instagram.com/reel/DhhcB1xTI69/",
       "github_path": "reels/sky-cat",
       "link": "https://github.com/aitestingstudio/1001/tree/main/reels/sky-cat",
-      "message": "Here is the full impossible-zoom guide 👇 {link}"
+      "message": "Here is the full impossible-zoom guide 👇 {link}",
+      "media_id": "18134562922874994"
     }
   ]
 }

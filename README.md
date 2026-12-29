@@ -10,7 +10,7 @@ Solo tests + honest comparisons of AI video models. New test daily.
 
 | Reel | Keyword | What you learn | Guide |
 |---|---|---|---|
-| Sky Cat | `SKYCAT` | One straight zoom through two cats' eye reflections and a floating machine; seamless loop; edit-only dreamy slowdown | [reels/sky-cat](reels/sky-cat/) |
+| [Sky Cat](https://www.instagram.com/reel/DhhcB1xTI69/) | `SKYCAT` | One straight zoom through two cats' eye reflections and a floating machine; seamless loop; edit-only dreamy slowdown | [reels/sky-cat](reels/sky-cat/) |
 | Endhayya Saami Dance | `SAAMI` | Original couple choreography; drone pull-back; strongly animated paper-cut layered background | [reels/endhayya-saami-dance](reels/endhayya-saami-dance/) |
 | [Twelve Words](https://www.instagram.com/reel/DhccbJuTweR/) | `TEST` | 12 graphics words that make AI video look real; burning 3D-text hook; geek narration sync | [reels/twelve-words](reels/twelve-words/) |
 | [Mountain Highway Tea](https://www.instagram.com/reel/DhftQsFBmr3/) | `HIGHWAY` | 3-scene slow story: empty hands → buy chai → share the view; style + character lock | [reels/mountain-highway-tea](reels/mountain-highway-tea/) |

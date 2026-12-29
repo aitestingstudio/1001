@@ -1,5 +1,6 @@
 # Sky Cat — The Impossible Straight Zoom
 
+**Watch the reel:** https://www.instagram.com/reel/DhhcB1xTI69/
 **Get this guide:** comment `SKYCAT` on the reel (follow @aitestingstudio first)
 
 One straight zoom, zero cuts. A white cat faces the camera; the camera
