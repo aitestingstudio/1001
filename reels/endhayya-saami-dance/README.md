@@ -1,6 +1,6 @@
 # Endhayya Saami Dance — Original Choreography, Drone Shot, Animated Paper-Cut World
 
-**Watch the reel:** https://www.instagram.com/aitestingstudio/ (link added after posting)
+**Watch the reel:** https://www.instagram.com/reel/DhhBJ2Jzyv6/
 **Get this guide:** comment `SAAMI` on the reel (follow @aitestingstudio first)
 
 A 20-second original couple-dance choreography inspired by the *mood* of the
