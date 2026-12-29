@@ -27,6 +27,13 @@
       "link": "https://github.com/aitestingstudio/1001/tree/main/reels/mountain-highway-tea",
       "message": "Here is the full tea-shop scene guide 👇 {link}",
       "media_id": "18132692956887436"
+    },
+    {
+      "keyword": "SAAMI",
+      "reel": "Endhayya Saami Dance",
+      "github_path": "reels/endhayya-saami-dance",
+      "link": "https://github.com/aitestingstudio/1001/tree/main/reels/endhayya-saami-dance",
+      "message": "Here is the full dance choreography guide 👇 {link}"
     }
   ]
 }
