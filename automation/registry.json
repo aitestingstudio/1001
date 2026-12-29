@@ -34,6 +34,13 @@
       "github_path": "reels/endhayya-saami-dance",
       "link": "https://github.com/aitestingstudio/1001/tree/main/reels/endhayya-saami-dance",
       "message": "Here is the full dance choreography guide 👇 {link}"
+    },
+    {
+      "keyword": "SKYCAT",
+      "reel": "Sky Cat",
+      "github_path": "reels/sky-cat",
+      "link": "https://github.com/aitestingstudio/1001/tree/main/reels/sky-cat",
+      "message": "Here is the full impossible-zoom guide 👇 {link}"
     }
   ]
 }
