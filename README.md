@@ -10,6 +10,7 @@ Solo tests + honest comparisons of AI video models. New test daily.
 
 | Reel | Keyword | What you learn | Guide |
 |---|---|---|---|
+| Sunset Express | `TRAIN` | Animate a poster through sunset, rain, moonlight and sunrise | [reels/sunset-express](reels/sunset-express/) |
 | Last Stroke | `CODE` | Copy one ChatGPT prompt to make the 50-artist loop and laptop reel | [reels/last-stroke](reels/last-stroke/) |
 | [Sky Cat](https://www.instagram.com/reel/DhhcB1xTI69/) | `SKYCAT` | One straight zoom through two cats' eye reflections and a floating machine; seamless loop; edit-only dreamy slowdown | [reels/sky-cat](reels/sky-cat/) |
 | Endhayya Saami Dance | `SAAMI` | Original couple choreography; drone pull-back; strongly animated paper-cut layered background | [reels/endhayya-saami-dance](reels/endhayya-saami-dance/) |
