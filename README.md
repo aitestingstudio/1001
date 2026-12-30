@@ -10,6 +10,7 @@ Solo tests + honest comparisons of AI video models. New test daily.
 
 | Reel | Keyword | What you learn | Guide |
 |---|---|---|---|
+| Last Stroke | `CODE` | Draw 50 artists in C++, hold a painting still for ten frames and animate the laptop editing timeline | [reels/last-stroke](reels/last-stroke/) |
 | [Sky Cat](https://www.instagram.com/reel/DhhcB1xTI69/) | `SKYCAT` | One straight zoom through two cats' eye reflections and a floating machine; seamless loop; edit-only dreamy slowdown | [reels/sky-cat](reels/sky-cat/) |
 | Endhayya Saami Dance | `SAAMI` | Original couple choreography; drone pull-back; strongly animated paper-cut layered background | [reels/endhayya-saami-dance](reels/endhayya-saami-dance/) |
 | [Twelve Words](https://www.instagram.com/reel/DhccbJuTweR/) | `TEST` | 12 graphics words that make AI video look real; burning 3D-text hook; geek narration sync | [reels/twelve-words](reels/twelve-words/) |

@@ -43,6 +43,13 @@
       "link": "https://github.com/aitestingstudio/1001/tree/main/reels/sky-cat",
       "message": "Here is the full impossible-zoom guide 👇 {link}",
       "media_id": "18134562922874994"
+    },
+    {
+      "keyword": "CODE",
+      "reel": "Last Stroke",
+      "github_path": "reels/last-stroke",
+      "link": "https://github.com/aitestingstudio/1001/tree/main/reels/last-stroke",
+      "message": "Here’s the Last Stroke animation code and step-by-step guide 👇 {link}"
     }
   ]
 }

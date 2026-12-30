@@ -1,0 +1,54 @@
+1
+00:00:00,050 --> 00:00:03,700
+Watch her eyes. She only
+wakes up after the last stroke.
+
+2
+00:00:05,750 --> 00:00:08,060
+How did I make fifty
+paintings come alive?
+
+3
+00:00:08,120 --> 00:00:11,890
+I drew one artist in code, using
+curves for her face, hair and clothes.
+
+4
+00:00:11,950 --> 00:00:16,190
+Then I changed the colours, hairstyles
+and accessories to create fifty different looks.
+
+5
+00:00:16,250 --> 00:00:20,070
+For each painting, I froze the
+next artist with her eyes closed.
+
+6
+00:00:20,130 --> 00:00:24,090
+I traced the edges to turn
+that pose into a pencil sketch.
+
+7
+00:00:24,150 --> 00:00:28,100
+As the brush moves, a mask
+reveals the colour underneath.
+
+8
+00:00:28,160 --> 00:00:32,080
+Here's the trick. After the
+last stroke, I wait ten frames.
+
+9
+00:00:32,140 --> 00:00:36,080
+Then her eyes open,
+and she lifts her brush.
+
+10
+00:00:36,140 --> 00:00:40,100
+I double the camera scale until
+her canvas becomes our whole world.
+
+11
+00:00:40,160 --> 00:00:43,240
+And artist fifty? She
+paints the very first girl.
